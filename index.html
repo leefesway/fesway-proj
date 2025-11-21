@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+    <section>
+      <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+  <img src="Images/logo.png" alt="Logo" width="60" height="60" class="d-inline-block align-text-middle me-2">Pedal Craft</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html"><i class="bi bi-house-door"></i> Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html"><i class="bi bi-people"></i> About Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-bicycle"></i> Products
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="bikes.html">Bikes/Roadbikes</a></li>
+            <li><a class="dropdown-item" href="accessories.html">Accessories</a></li>
+            <li><a class="dropdown-item" href="bikeparts.html">Bike Parts</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="cart.html"><i class="bi bi-bag-heart"></i> Cart</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="login.html"><i class="bi bi-box-arrow-in-right"></i> Login/Register</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    </section>
+
+<!-- carousel -->
+<!-- carousel -->
+<section class="d-flex justify-content-center my-5 pt-5">
+  <div id="carouselExampleCaptions" class="carousel slide w-75">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="10000">
+        <img src="Images/Cervelo Soloist Carbon Road Bike Ultegra DI2 - Gold Dust.webp" class="d-block w-100 rounded" alt="...">
+        <div class="carousel-caption d-block text-dark">
+          <h5>Cervelo Soloist</h5>
+          <p>It’s a race bike that can accommodate mechanical and electronic shifting, can hammer out the training miles in all weather, and yet still has the chops to leap off the front at that decisive moment. That’s the Soloist./p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="10000">
+        <img src="Images/Giant Propel Advanced 1 Advanced-Grade Composite Race Bike SRAM Rival - AeroSpace Blue.webp" class="d-block w-100 rounded" alt="...">
+        <div class="carousel-caption d-block text-dark">
+          <h5>Giant Propel Advanced 1</h5>
+          <p>Giant’s High Performance Grade raw carbon material is used to produce this custom frame material in our own composite factory with a high stiffness-to-weight ratio.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="10000">
+        <img src="Images/Orbea Avant H30-D Alloy Shimano 105 Disc Road Bike - Graphite.webp" class="d-block w-100 rounded" alt="...">
+        <div class="carousel-caption d-block text-dark">
+          <h5>Orbea Avant</h5>
+          <p>A super-durable, versatile and enlivening road bike that is great for endurance riding across a variety of road surfaces.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon bg-dark p-3 rounded-circle" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+
+<!-- this is for card section -->
+ <section class="my-5">
+  <h1 class="Top text-center mb-4"> Top Products from Pedal Craft</h1>
+  <div class="row row-cols-1 row-cols-md-3 w-75 mx-auto mt-5 mx-5">
+  <div class="col">
+    <div class="card h-100 d-flex flex-column">
+      <img src="Images/Giant Propel Advanced 1 Advanced-Grade Composite Race Bike SRAM Rival - AeroSpace Blue.webp" class="card-img-top" alt="...">
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title">Giant Propel Advanced 1 Advanced-Grade Composite Race Bike SRAM Rival - AeroSpace Blue</h5>
+        <p class="card-text flex-grow-1">AeroSystem Shaping, a result of CFD analysis and dynamic wind-tunnel testing, optimises aerodynamic performance at every yaw angle. The truncated ellipse airfoil tube shapes and all-new Contact SL Aero cockpit produce superior aero performance. Advanced-grade composite frame and hybrid alloy/composite fork deliver optimal stiffness and weight savings. The result is an even greater stiffness-to-weight advantage.</p>
+        <p>₱204,000.00</p>
+        <button type="button" class="btn btn-warning mt-auto">Add to cart</button>
+      
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 11 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 d-flex flex-column">
+      <img src="Images/Cervelo Soloist Carbon Road Bike Ultegra DI2 - Gold Dust.webp" class="card-img-top" alt="...">
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title">Cervelo Soloist Carbon Road Bike Ultegra DI2 - Gold Dust</h5>
+        <p class="card-text flex-grow-1">The Soloist. It’s a name from deep in our history, but immediately familiar to anyone with bike racing memories extending back to the early-2000s. It was the weapon of choice for top World Tour contenders on CSC and the Cervelo Test Team, and we’re bringing it back for a new generation. The new Soloist is designed for the week-in, week-out rider and racer who can only justify one high-performance bike.</p>
+        <p>₱337,500.00</p>
+        <button type="button" class="btn btn-warning mt-auto">Add to cart</button>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 34 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100 d-flex flex-column">
+      <img src="Images/Orbea Avant H30-D Alloy Shimano 105 Disc Road Bike - Graphite.webp" class="card-img-top" alt="...">
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title">Orbea Avant H30-D Alloy Shimano 105 Disc Road Bike - Graphite</h5>
+        <p class="card-text flex-grow-1">Fusing a state of the art aluminium frame with a comfortable geometry and a smattering of precise components, the Orbea Avant H30-D Disc Road Bike promotes performance to the most enduring rides across mixed topography and varying road surfaces.A hydroformed frame with neat internal cable routing is realised from a high grade of aluminium and boasts variable thickness tubing to increase lateral stiffness and power transfer while keeping the weight low.</p>
+         <p>₱94,500.00</p>
+         <button type="button" class="btn btn-warning mt-auto">Add to cart</button>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 23 mins ago</small>
+      </div>
+    </div>
+  </div>
+</div>
+<br>
+
+
+<br>
+<!-- Gallery -->
+<section>
+     <h1 class="top text-center mb-4" style="font-family: Courier, monospace; font-weight: bold;">Gallery</h1>
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6 d-flex justify-content-center mb-5">
+        <video class="border border-3 border-warning" width="560" height="315" controls>
+          <source src="Videos/cERVELO sOLOIST.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="col-md-6 d-flex justify-content-center mb-5">
+        <video class="border border-3 border-warning" width="560" height="315" controls>
+          <source src="Videos/GIANT pROPEL.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="col-md-6 d-flex justify-content-center mb-5">
+        <video class="border border-3 border-warning" width="560" height="315" controls>
+          <source src="Videos/ORBEA_AVANT(1080p).mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Remove the container if you want to extend the Footer to full width. -->
+<div class="container my-5">
+
+  <footer class="text-white text-center text-lg-start bg-dark">
+    <!-- Grid container -->
+    <div class="container p-4">
+      <!--Grid row-->
+      <div class="row mt-4">
+        <!--Grid column-->
+        <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+          <h5 class="text-uppercase mb-4">About Us</h5>
+
+          <p>
+            Pedal Craft is dedicated to providing quality bicycles, parts, and accessories for riders of all levels. We believe cycling is more than transportation, it is a lifestyle that promotes health, freedom, and adventure. Our team works to offer reliable products, expert service, and fair prices. Whether you are a beginner or a seasoned rider, we aim to support your journey on the road.
+          </p>
+
+          <div class="mt-4">
+            <!-- Facebook -->
+            <a type="button" class="btn btn-floating btn-light btn-lg"><i class="fab fa-facebook-f"><i class="bi bi-facebook"></i></i></a>
+            <!-- Dribbble -->
+            <a type="button" class="btn btn-floating btn-light btn-lg"><i class="fab fa-dribbble"> <i class="bi bi-whatsapp"></i></i></a>
+            <!-- Twitter -->
+            <a type="button" class="btn btn-floating btn-light btn-lg"><i class="fab fa-twitter"><i class="bi bi-twitter"></i></i></a>
+            <!-- Google + -->
+            <a type="button" class="btn btn-floating btn-light btn-lg"><i class="fab fa-google-plus-g"><i class="bi bi-google"></i></i></a>
+            <!-- Linkedin -->
+          </div>
+        </div>
+        <!--Grid column-->
+
+        <!--Grid column-->
+        <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+          <h5 class="text-uppercase mb-4 pb-1">Search something</h5>
+
+          <div class="form-outline form-white mb-4">
+            <input type="text" id="formControlLg" class="form-control form-control-lg" />
+            <label class="form-label" for="formControlLg">Search</label>
+          </div>
+
+          <ul class="fa-ul" style="margin-left: 1.65em;">
+            <li class="mb-3">
+              <span class="fa-li"><i class="fas fa-home"></i></span><span class="ms-2">2616, Bontoc, Mt. Province, Philippines  </span>
+            </li>
+            <li class="mb-3">
+              <span class="fa-li"><i class="fas fa-envelope"></i></span><span class="ms-2">fesway@gmail.com</span>
+            </li>
+            <li class="mb-3">
+              <span class="fa-li"><i class="fas fa-phone"></i></span><span class="ms-2">+639 213 025 041</span>
+            </li>
+          </ul>
+        </div>
+        <!--Grid column-->
+
+        <!--Grid column-->
+        <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+          <h5 class="text-uppercase mb-4">Opening hours</h5>
+
+          <table class="table text-center text-white">
+            <tbody class="fw-normal">
+              <tr>
+                <td>Mon - Thu:</td>
+                <td>8am - 9pm</td>
+              </tr>
+              <tr>
+                <td>Fri - Sat:</td>
+                <td>8am - 1am</td>
+              </tr>
+              <tr>
+                <td>Sunday:</td>
+                <td>9am - 10pm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!--Grid column-->
+      </div>
+      <!--Grid row-->
+    </div>
+    <!-- Grid container -->
+
+    <!-- Copyright -->
+    <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+      © 2025 Copyright:
+      <a class="text-white" href="https://mdbootstrap.com/">PedalCraft.com</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+
+</div>
+<!-- End of .container -->
+ </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
